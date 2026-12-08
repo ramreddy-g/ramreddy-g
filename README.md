@@ -134,6 +134,66 @@ Banking Technology Consulting
 
 Enterprise Solution Design
 
+Key Banking Transformation Projects
+
+1. Finacle Core Banking Upgrade – IndusInd Bank
+
+Role: Vice President – Solution Design Group
+
+Contributed to the Finacle core banking version upgrade from 10.2.09 to 10.2.25.
+
+Reviewed functional and technical solution changes and supported implementation planning.
+
+Coordinated customization reviews, data-patch assessments and functional validation.
+
+Supported regulatory and banking initiatives covering PAN-Aadhaar, DPDPA and TDS management.
+
+Worked across Liabilities and Payments functional areas.
+
+2. Finacle International Banking Implementations – Infosys
+
+Role: Lead Consultant – Finacle
+
+Contributed to international core banking implementations and transformation programmes across multiple countries.
+
+Worked with banking institutions including Bank of Baroda International and Standard Bank South Africa.
+
+Supported functional consulting, solution design, implementation coordination and production support.
+
+Worked across multiple banking environments spanning more than 18 countries.
+
+Contributed to successful delivery and received individual and team-level recognition.
+
+3. Bank of Baroda Domestic Core Banking Migration
+
+Role: Techno-Functional Coordinator & Product Owner
+
+Coordinated techno-functional activities for the Finacle core banking migration from version 10.2.18 to 10.2.25.
+
+Performed Product Owner responsibilities, coordinating functional requirements, business priorities and implementation deliverables.
+
+Reviewed customization requirements and functional specifications, ensuring alignment with banking business requirements.
+
+Coordinated between bank stakeholders, functional teams and technical implementation teams.
+
+Facilitated requirement clarification, solution discussions, customization reviews and implementation planning.
+
+Monitored functional deliverables, testing activities and implementation dependencies.
+
+Supported post-deployment activities, issue resolution and production stabilization.
+
+4. International Core Banking Implementations – Oracle FLEXCUBE & Fidelity PROFILE
+
+Role: Functional Consultant / Implementation Consultant
+
+Contributed to core banking implementation and functional consulting engagements using Oracle FLEXCUBE and Fidelity PROFILE.
+
+Worked across international banking environments, including Africa, Europe and Southeast Asia.
+
+Supported functional requirements, product configuration, solution implementation and production support.
+
+Gained extensive exposure to retail and corporate banking operations and international banking requirements.
+
 Professional Objective
 
 Interested in senior leadership, solution architecture, strategic program management, product ownership and techno-functional consulting opportunities in the global banking and financial services industry.
