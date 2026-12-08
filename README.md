@@ -96,44 +96,6 @@ Trade Finance
 
 Regulatory and Compliance Implementations
 
-Professional Experience
-
-IndusInd Bank – Vice President, Solution Design Group
-
-Infosys – Lead Consultant, Finacle
-
-Oracle Financial Services / i-flex – Consultant
-
-ING Vysya Bank – Manager
-
-Technology & Delivery Skills
-
-Oracle SQL and PL/SQL
-
-UNIX Shell Scripting
-
-SDLC and Agile Delivery
-
-Functional and Technical Solution Coordination
-
-Banking Product Configuration
-
-Customization Review and Implementation Governance
-
-Areas of Interest
-
-Core Banking Modernization
-
-Banking Digital Transformation
-
-Fintech and Financial Services Technology
-
-AI and Generative AI in Banking
-
-Banking Technology Consulting
-
-Enterprise Solution Design
-
 Key Banking Transformation Projects
 
 1. Finacle Core Banking Upgrade – IndusInd Bank
@@ -193,6 +155,44 @@ Worked across international banking environments, including Africa, Europe and S
 Supported functional requirements, product configuration, solution implementation and production support.
 
 Gained extensive exposure to retail and corporate banking operations and international banking requirements.
+
+Professional Experience
+
+IndusInd Bank – Vice President, Solution Design Group
+
+Infosys – Lead Consultant, Finacle
+
+Oracle Financial Services / i-flex – Consultant
+
+ING Vysya Bank – Manager
+
+Technology & Delivery Skills
+
+Oracle SQL and PL/SQL
+
+UNIX Shell Scripting
+
+SDLC and Agile Delivery
+
+Functional and Technical Solution Coordination
+
+Banking Product Configuration
+
+Customization Review and Implementation Governance
+
+Areas of Interest
+
+Core Banking Modernization
+
+Banking Digital Transformation
+
+Fintech and Financial Services Technology
+
+AI and Generative AI in Banking
+
+Banking Technology Consulting
+
+Enterprise Solution Design
 
 Professional Objective
 
