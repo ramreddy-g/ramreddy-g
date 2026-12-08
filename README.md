@@ -10,6 +10,36 @@ I am a senior techno-functional banking technology professional with 27 years of
 
 I have worked with leading banking technology platforms and financial institutions across India, Europe, Southeast Asia and Africa, covering more than 18 countries.
 
+Presentation, Communication & Leadership Skills
+
+Executive Presentations: Presenting banking technology strategies, solution proposals, project status and transformation roadmaps to senior management and stakeholders.
+
+Solution Presentations: Explaining core banking solutions, functional architecture, customization approaches and implementation strategies.
+
+Stakeholder Communication: Effective communication with business users, IT teams, banking leadership, vendors and global implementation teams.
+
+Requirements & Functional Workshops: Conducting requirement-gathering sessions, gap analysis discussions and functional walkthroughs.
+
+Project Governance: Presenting project progress, milestones, risks, dependencies and implementation challenges.
+
+Product Demonstrations: Demonstrating core banking functionalities across Liabilities, Lending, Payments and Trade Finance.
+
+Team Leadership: Leading cross-functional teams, mentoring consultants and coordinating geographically distributed teams.
+
+Knowledge Sharing: Conducting training sessions, knowledge-transfer workshops and technical-functional presentations.
+
+Leadership & Professional Strengths
+
+Strong techno-functional communication bridging business and technology.
+
+Ability to simplify complex banking concepts for business and technical audiences.
+
+Confident in client-facing discussions and international banking engagements.
+
+Experience coordinating stakeholders across multiple countries and banking environments.
+
+Structured approach to problem-solving, decision-making and solution communication.
+
 Professional Expertise
 
 Core Banking Implementation & Transformation
