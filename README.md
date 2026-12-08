@@ -140,11 +140,3 @@ Interested in senior leadership, solution architecture, strategic program manage
 
 Professional Focus: Banking Technology Leadership | Core Banking Transformation | Solution Design | International Banking Implementations | Strategic Delivery Management
 
-Banking Technology Consulting
-
-Enterprise Solution Design
-
-Professional Objective
-
-Interested in senior leadership, solution architecture, strategic program management, product ownership and techno-functional consulting opportunities in the global banking and financial services industry.
-
