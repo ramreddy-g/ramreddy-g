@@ -4,145 +4,107 @@ Senior Banking Technology & Core Banking Transformation Leader
 
 27 Years of Banking Technology Experience | Finacle | Oracle FLEXCUBE | Fidelity PROFILE
 
-Hyderabad, India | Available for International Remote Consulting Opportunities
+Welcome to my GitHub profile!
 
-Professional Summary
+I am a senior techno-functional banking technology professional with 27 years of experience in core banking transformation, solution design, implementation, customization, functional consulting and production support across international banking environments.
 
-Senior Banking Technology and Techno-Functional Consultant with 27 years of experience in core banking implementations, international banking transformation, functional solution design, product configuration, customization governance, migration and production support.
+I have worked with leading banking technology platforms and financial institutions across India, Europe, Southeast Asia and Africa, covering more than 18 countries.
 
-Extensive experience across three major core banking platforms:
+Professional Expertise
 
-Infosys Finacle – Core banking implementations, upgrades, customization and functional consulting.
+Core Banking Implementation & Transformation
 
-Oracle FLEXCUBE – Corporate banking, liabilities, payments, implementation and solution design.
+Finacle Core Banking Solutions
 
-Fidelity PROFILE – International banking implementations and product support.
+Oracle FLEXCUBE
 
-Experience working with banking institutions across 18+ countries, collaborating with business stakeholders, technology teams, product specialists and implementation partners.
+Fidelity PROFILE
 
-Core Competencies
+Banking Solution Architecture & Functional Design
 
-Core Banking Transformation & Modernization
+Requirements Gathering and Gap Analysis
 
-Banking Solution Design & Functional Architecture
+Customization Documentation Review and Delivery Coordination
 
-Business Requirements & Gap Analysis
+Core Banking Migration and Version Upgrades
 
-Core Banking Product Configuration
+Digital Banking and API-led Integrations
 
-Customization Documentation & Governance
+Functional Testing, UAT and Production Support
 
-Data Migration & Core Banking Upgrades
-
-SIT, UAT and Production Support
-
-Banking Product Management
-
-Program & Delivery Management
-
-Stakeholder and Vendor Management
-
-International Banking Implementations
+Stakeholder and Delivery Management
 
 Core Banking Platforms
 
 Platform
 
-Areas of Expertise
+Experience
 
 Finacle
 
-Core banking, liabilities, payments, upgrades and customization
+Implementation, customization, migration and support
 
 Oracle FLEXCUBE
 
-Core banking, corporate banking, solution design and implementation
+Functional consulting and implementation
 
 Fidelity PROFILE
 
-International banking implementations and functional support
+International banking implementations and support
+
+Banking Functional Domains
+
+Retail and Corporate Banking
+
+Liabilities and Deposits
+
+Lending and Advances
+
+Payments and Transaction Banking
+
+Trade Finance
+
+Regulatory and Compliance Implementations
 
 Professional Experience
 
-IndusInd Bank – Vice President
+IndusInd Bank – Vice President, Solution Design Group
 
-Solution Design Group. Core banking solution design, Finacle upgrades, regulatory enhancements, liabilities and payments.
-
-Infosys – Lead Consultant
-
-International Finacle implementations, banking transformation, functional consulting, customization and implementation leadership.
+Infosys – Lead Consultant, Finacle
 
 Oracle Financial Services / i-flex – Consultant
 
-Core banking implementation and international banking product consulting.
-
 ING Vysya Bank – Manager
 
-Banking operations and technology experience.
-
-Selected Professional Experience
-
-Finacle core banking upgrade from version 10.2.09 to 10.2.25.
-
-Finacle domestic banking migration and implementation leadership.
-
-International banking implementations across multiple geographies.
-
-Banking solution design covering liabilities, lending, payments and trade finance.
-
-Functional and technical coordination for core banking customization.
-
-Banking regulatory and product enhancements.
-
-Technology Knowledge
+Technology & Delivery Skills
 
 Oracle SQL and PL/SQL
 
-UNIX / Shell scripting
+UNIX Shell Scripting
 
-Banking application architecture
+SDLC and Agile Delivery
 
-Software Development Life Cycle (SDLC)
+Functional and Technical Solution Coordination
 
-Agile delivery and product ownership
+Banking Product Configuration
 
-Functional and technical implementation governance
+Customization Review and Implementation Governance
 
-International Opportunities
+Areas of Interest
 
-Interested in senior international opportunities including:
+Core Banking Modernization
 
-Principal Banking Consultant
+Banking Digital Transformation
 
-Core Banking Transformation Lead
+Fintech and Financial Services Technology
 
-Senior Banking Solution Architect
+AI and Generative AI in Banking
 
-Banking Technology Program Director
+Banking Technology Consulting
 
-Finacle / FLEXCUBE Functional Consultant
+Enterprise Solution Design
 
-Banking Product Owner
+Professional Objective
 
-Banking Technology Delivery Head
-
-Preferred engagement: International remote employment and independent consulting contracts with ASIA,  US and European banking technology companies, while based in Hyderabad, India.
-
-Education
-
-MS Software Systems – BITS Pilani
-
-M.Tech – JNTU
-
-B.Tech – Kakatiya University
-
-Contact
-
-LinkedIn: https://www.linkedin.com/in/ramreddy-gaddam/
-
-Email:reddyramg@gmail.com
-
-Location: Hyderabad, India
-
-Core Banking | Banking Transformation | Finacle | FLEXCUBE | PROFILE | International Banking Consulting
+Interested in senior leadership, solution architecture, strategic program management, product ownership and techno-functional consulting opportunities in the global banking and financial services industry.
 
