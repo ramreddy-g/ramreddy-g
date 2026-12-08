@@ -198,5 +198,13 @@ Professional Objective
 
 Interested in senior leadership, solution architecture, strategic program management, product ownership and techno-functional consulting opportunities in the global banking and financial services industry.
 
+Connect With Me
+
+GitHub: https://github.com/ramreddyg-g
+
+LinkedIn: https://www.linkedin.com/in/ramreddy-gaddam/
+
+Email:reddyramg@gmail.com/reddyram1@yahoo.com
+
 Professional Focus: Banking Technology Leadership | Core Banking Transformation | Solution Design | International Banking Implementations | Strategic Delivery Management
 
